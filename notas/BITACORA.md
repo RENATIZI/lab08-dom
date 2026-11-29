@@ -34,5 +34,5 @@ Laboratorio 08: JavaScript Interactivo - DOM, Eventos y Objetos. Navegador usado
 | mouse | `"Mouse"` | `45` | `33.75` |
 | teclado | `"Teclado"` | `120` | `90` |
 
-[Bitacora de JavaScript interactivo](notas/BITACORA.md)
-[Ver la pagina en vivo](https://RENATIZI.github.io/lab08-dom/)
+[Bitacora de JavaScript interactivo](https://github.com/RENATIZI/lab08-dom/blob/main/notas/BITACORA.md)
+[Ver la pagina en vivo](https://renatizi.github.io/lab08-dom/notas/)
