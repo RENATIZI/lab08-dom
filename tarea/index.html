@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tareas - Lab 08</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 520px;
+      margin: 40px auto;
+      padding: 0 16px;
+      color: #1f2937;
+    }
+    form {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    input, select, button {
+      padding: 8px 12px;
+      font-size: 14px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+    }
+    input { flex: 1; }
+    button {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover { background-color: #1d4ed8; }
+    .error {
+      color: #dc2626;
+      font-size: 13px;
+      min-height: 18px;
+      margin: 0 0 12px 0;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .completada span {
+      text-decoration: line-through;
+      color: #6b7280;
+    }
+    .acciones {
+      display: flex;
+      gap: 6px;
+    }
+    .btn-completar { background-color: #10b981; }
+    .btn-completar:hover { background-color: #059669; }
+    .btn-borrar { background-color: #ef4444; }
+    .btn-borrar:hover { background-color: #dc2626; }
+  </style>
+</head>
+<body>
+  <h1>Gestor de Tareas</h1>
+
+  <form id="form-tarea">
+    <input type="text" id="input-titulo" placeholder="Escribe una tarea...">
+    <select id="select-prioridad">
+      <option value="Alta">Alta</option>
+      <option value="Media" selected>Media</option>
+      <option value="Baja">Baja</option>
+    </select>
+    <button type="submit">Agregar</button>
+  </form>
+
+  <p id="mensaje-error" class="error"></p>
+  <p>Total de tareas activas: <strong id="contador">0</strong></p>
+
+  <ul id="lista-tareas"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
